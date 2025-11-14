@@ -1,0 +1,24 @@
+{
+  "name": "visit-counter-app",
+  "version": "1.0.0",
+  "description": "A simple full-stack visit counter application with React frontend and Express backend",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "preview:frontend": "cd frontend && npm run preview"
+  },
+  "keywords": [
+    "react",
+    "express",
+    "vite",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "ISC"
+}
